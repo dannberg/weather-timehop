@@ -1,42 +1,157 @@
-#root {
-  max-width: 1280px;
+.app {
+  max-width: 600px;
   margin: 0 auto;
-  padding: 2rem;
+  padding: 1rem 1rem 2rem;
+}
+
+.app-title {
+  font-size: 1.5rem;
+  margin: 0;
+  font-weight: 700;
   text-align: center;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.app-subtitle {
+  font-size: 0.875rem;
+  color: #666;
+  margin: 0.25rem 0 1rem;
+  text-align: center;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* ── Date picker ── */
+
+.date-picker-row {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+  align-items: center;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+.date-picker-row input[type="date"] {
+  font-size: 1rem;
+  padding: 0.4rem 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
 }
 
-.card {
-  padding: 2em;
+.today-btn {
+  font-size: 0.875rem;
+  padding: 0.4rem 0.75rem;
+  background: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
 }
 
-.read-the-docs {
+.today-btn:hover {
+  background: #e0e0e0;
+}
+
+/* ── Weather table ── */
+
+.weather-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.weather-table th,
+.weather-table td {
+  padding: 6px 12px;
+  text-align: right;
+}
+
+.weather-table th:first-child,
+.weather-table td:first-child {
+  text-align: left;
+}
+
+.weather-table th {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
   color: #888;
+  border-bottom: 1px solid #ddd;
+}
+
+/* ── Today row ── */
+
+.today-row td {
+  font-weight: 700;
+  background-color: #e8f4fd;
+}
+
+.today-row td:first-child {
+  border-radius: 4px 0 0 4px;
+}
+
+.today-row td:last-child {
+  border-radius: 0 4px 4px 0;
+}
+
+/* ── Divider row ── */
+
+.divider-row td {
+  padding: 0;
+  height: 2px;
+  background-color: #d0d0d0;
+}
+
+/* ── Row hover ── */
+
+.weather-table tbody tr:hover:not(.today-row):not(.divider-row) {
+  background-color: #f8f8f8;
+}
+
+/* ── Skeleton shimmer ── */
+
+.skeleton-cell {
+  display: block;
+  height: 1em;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #e0e0e0 25%, #f0f0f0 50%, #e0e0e0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton-cell {
+    animation: none;
+    background: #e0e0e0;
+  }
+}
+
+/* ── Error state ── */
+
+.error-state {
+  text-align: center;
+  padding: 2rem 1rem;
+  color: #666;
+}
+
+.error-message {
+  margin-bottom: 1rem;
+}
+
+.retry-btn {
+  font-size: 0.875rem;
+  padding: 0.5rem 1rem;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.retry-btn:hover {
+  background: #f0f0f0;
 }

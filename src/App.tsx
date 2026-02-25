@@ -1,35 +1,33 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import { useState } from 'react';
+import { getTodayLocal } from './utils/dateUtils';
+import { useWeatherData } from './hooks/useWeatherData';
+import { DatePicker } from './components/DatePicker';
+import { WeatherTable } from './components/WeatherTable';
+import { SkeletonTable } from './components/SkeletonTable';
+import './App.css';
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [selectedDate, setSelectedDate] = useState(getTodayLocal());
+  const { state, refetch } = useWeatherData(selectedDate);
 
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
+    <div className="app">
+      <h1 className="app-title">Weather Timehop</h1>
+      <p className="app-subtitle">Brooklyn, NY</p>
+      <DatePicker value={selectedDate} onChange={setSelectedDate} />
+
+      {state.status === 'loading' && <SkeletonTable />}
+
+      {state.status === 'success' && <WeatherTable dataset={state.dataset} />}
+
+      {state.status === 'error' && (
+        <div className="error-state" role="alert">
+          <p className="error-message">{state.error.message}</p>
+          <button className="retry-btn" onClick={refetch}>Try again</button>
+        </div>
+      )}
+    </div>
+  );
 }
 
-export default App
+export default App;
