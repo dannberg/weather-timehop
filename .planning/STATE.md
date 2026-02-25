@@ -10,28 +10,28 @@ See: .planning/PROJECT.md (updated 2026-02-23)
 ## Current Position
 
 Phase: 1 of 4 (Data Layer)
-Plan: 1 of 3 in current phase
+Plan: 2 of 3 in current phase
 Status: In progress
-Last activity: 2026-02-25 — Completed 01-01-PLAN.md (project scaffold + data layer foundation)
+Last activity: 2026-02-25 — Completed 01-02-PLAN.md (Open-Meteo API integration + data orchestrator)
 
-Progress: [█░░░░░░░░░] 10%
+Progress: [██░░░░░░░░] 20%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 1
+- Total plans completed: 2
 - Average duration: 3 min
-- Total execution time: 3 min
+- Total execution time: 6 min
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| 01-data-layer | 1/3 | 3 min | 3 min |
+| 01-data-layer | 2/3 | 6 min | 3 min |
 
 **Recent Trend:**
-- Last 5 plans: 3 min
-- Trend: —
+- Last 5 plans: 3 min, 3 min
+- Trend: Stable
 
 *Updated after each plan completion*
 
@@ -50,6 +50,9 @@ Recent decisions affecting current work:
 - [01-01]: Historical cache key uses MM-DD (not full date) — all 15 years stored under one permanent key per calendar date
 - [01-01]: Current cache key uses full YYYY-MM-DD — auto-invalidates next day, 1-hour TTL as secondary guard
 - [01-01]: Cache contract: getCached returns data or null; orchestrator must NOT fall back to stale data on API failure
+- [01-02]: Re-export cache functions via direct re-export (not import+re-export) — tsc -b noUnusedLocals rejects the latter
+- [01-02]: isSelectedDateToday compares month+day (not full date) — browsing Feb 25, 2020 still shows today's forecast when today is Feb 25
+- [01-02]: Promise.allSettled via individual .then/.catch captures to avoid PromiseSettledResult unwrapping verbosity
 
 ### Pending Todos
 
@@ -63,5 +66,5 @@ None.
 ## Session Continuity
 
 Last session: 2026-02-25
-Stopped at: Completed 01-01-PLAN.md — Phase 1 Plan 1 of 3 done
+Stopped at: Completed 01-02-PLAN.md — Phase 1 Plan 2 of 3 done
 Resume file: None
