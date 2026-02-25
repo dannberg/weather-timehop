@@ -38,8 +38,9 @@ export function transformArchiveResponse(response: any): WeatherDay[] {
   const tempMin = daily.variables(1)!.valuesArray()!;  // temperature_2m_min
   const precip  = daily.variables(2)!.valuesArray()!;  // precipitation_sum
 
-  const timeStart = Number(daily.timeStart());
-  const timeStep  = daily.timeInterval();
+  // SDK uses .time() (bigint) and .interval() (number), not .timeStart() / .timeInterval()
+  const timeStart = Number(daily.time());
+  const timeStep  = daily.interval();
   const count = tempMax.length;
 
   return Array.from({ length: count }, (_, i) => {
@@ -94,7 +95,8 @@ export function transformForecastResponse(response: any): WeatherDay {
   const tempMin = daily.variables(1)!.valuesArray()!;  // temperature_2m_min
   const precip  = daily.variables(2)!.valuesArray()!;  // precipitation_sum
 
-  const ts = Number(daily.timeStart());
+  // SDK uses .time() (bigint), not .timeStart()
+  const ts = Number(daily.time());
   // Apply UTC offset to get local-timezone date string
   const localDate = new Date((ts + utcOffsetSeconds) * 1000).toISOString().slice(0, 10);
 
