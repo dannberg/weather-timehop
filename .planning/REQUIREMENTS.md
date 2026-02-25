@@ -9,8 +9,8 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Data Layer
 
-- [ ] **DATA-01**: App fetches historical weather data for a selected date going back 10-20 years from Open-Meteo API
-- [ ] **DATA-02**: App fetches current-day weather (today's high/low, precipitation) as the anchor for comparison
+- [x] **DATA-01**: App fetches historical weather data for a selected date going back 10-20 years from Open-Meteo API
+- [x] **DATA-02**: App fetches current-day weather (today's high/low, precipitation) as the anchor for comparison
 - [x] **DATA-03**: Historical data is cached in localStorage to avoid redundant API calls
 - [x] **DATA-04**: Timezone is set to America/New_York to prevent UTC date mismatch bugs
 - [x] **DATA-05**: February 29 is handled gracefully (skips non-leap years without crashing)
@@ -76,8 +76,8 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| DATA-01 | Phase 1 | Pending |
-| DATA-02 | Phase 1 | Pending |
+| DATA-01 | Phase 1 | Complete |
+| DATA-02 | Phase 1 | Complete |
 | DATA-03 | Phase 1 | Complete |
 | DATA-04 | Phase 1 | Complete |
 | DATA-05 | Phase 1 | Complete |
