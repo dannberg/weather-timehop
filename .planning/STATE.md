@@ -9,12 +9,12 @@ See: .planning/PROJECT.md (updated 2026-02-23)
 
 ## Current Position
 
-Phase: 1 of 4 (Data Layer)
-Plan: 3 of 3 in current phase
-Status: Phase complete — all 3 plans done
-Last activity: 2026-02-25 — Completed 01-03-PLAN.md (end-to-end pipeline validation, human-verified)
+Phase: 2 of 4 (Core Display)
+Plan: 1 of 2 in current phase
+Status: In progress — plan 02-01 complete
+Last activity: 2026-02-25 — Completed 02-01-PLAN.md (React UI: hook, components, CSS)
 
-Progress: [███░░░░░░░] 30%
+Progress: [████░░░░░░] 40%
 
 ## Performance Metrics
 
@@ -56,6 +56,10 @@ Recent decisions affecting current work:
 - [01-03]: Open-Meteo single-range-request architecture confirmed rate-limit safe — 5,500+ entries returned in one call with no issues
 - [01-03]: /v1/forecast endpoint returns today's date with valid temps — confirmed safe to wire as "today row" in Phase 2
 - [01-03]: localStorage polyfill must be injected into globalThis before module imports in Node.js validation scripts
+- [02-01]: isCancelled flag in useEffect handles both rapid date changes and React StrictMode double-fire
+- [02-01]: retryCount state forces useEffect re-fire for Try again button without changing selectedDate
+- [02-01]: today row and divider hidden when currentWeather is null (non-today date browsing)
+- [02-01]: formatPrecip shows "0.0 in" for zero precip — zero is meaningful data, not absence
 
 ### Pending Todos
 
@@ -68,5 +72,5 @@ None — all Phase 1 blockers resolved by 01-03 validation run.
 ## Session Continuity
 
 Last session: 2026-02-25
-Stopped at: Completed 01-03-PLAN.md — Phase 1 complete (all 3 plans done)
+Stopped at: Completed 02-01-PLAN.md — Phase 2 plan 1 done (React UI with hook, components, CSS)
 Resume file: None

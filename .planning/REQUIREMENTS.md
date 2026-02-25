@@ -17,18 +17,18 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Core Display
 
-- [ ] **DISP-01**: User sees a year-by-year list showing high temp, low temp, and precipitation for each past year on the selected date
-- [ ] **DISP-02**: Today's weather row is visually distinct at the top of the list as the comparison anchor
+- [x] **DISP-01**: User sees a year-by-year list showing high temp, low temp, and precipitation for each past year on the selected date
+- [x] **DISP-02**: Today's weather row is visually distinct at the top of the list as the comparison anchor
 - [ ] **DISP-03**: User sees an "Is today unusual?" one-line verdict summarizing how today compares to historical average
 - [ ] **DISP-04**: Years are color-coded to show deviation from average (warmer/cooler/wetter/drier than typical)
 - [ ] **DISP-05**: User sees a bar chart of daily high temperatures across all years
 - [ ] **DISP-06**: User sees a precipitation chart alongside the temperature chart
-- [ ] **DISP-07**: User sees a loading state while data is being fetched
+- [x] **DISP-07**: User sees a loading state while data is being fetched
 
 ### Navigation
 
-- [ ] **NAV-01**: User can pick any date via a date picker, defaulting to today
-- [ ] **NAV-02**: App defaults to Brooklyn, NY (zip 11201 / coordinates 40.6892, -73.9857)
+- [x] **NAV-01**: User can pick any date via a date picker, defaulting to today
+- [x] **NAV-02**: App defaults to Brooklyn, NY (zip 11201 / coordinates 40.6892, -73.9857)
 
 ### Design
 
@@ -81,15 +81,15 @@ Which phases cover which requirements. Updated during roadmap creation.
 | DATA-03 | Phase 1 | Complete |
 | DATA-04 | Phase 1 | Complete |
 | DATA-05 | Phase 1 | Complete |
-| DISP-01 | Phase 2 | Pending |
-| DISP-02 | Phase 2 | Pending |
+| DISP-01 | Phase 2 | Complete |
+| DISP-02 | Phase 2 | Complete |
 | DISP-03 | Phase 3 | Pending |
 | DISP-04 | Phase 4 | Pending |
 | DISP-05 | Phase 3 | Pending |
 | DISP-06 | Phase 3 | Pending |
-| DISP-07 | Phase 2 | Pending |
-| NAV-01 | Phase 2 | Pending |
-| NAV-02 | Phase 2 | Pending |
+| DISP-07 | Phase 2 | Complete |
+| NAV-01 | Phase 2 | Complete |
+| NAV-02 | Phase 2 | Complete |
 | DESG-01 | Phase 4 | Pending |
 | DESG-02 | Phase 4 | Pending |
 
@@ -100,4 +100,4 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 ---
 *Requirements defined: 2026-02-23*
-*Last updated: 2026-02-25 after 01-01-PLAN.md execution (DATA-03, DATA-04, DATA-05 complete)*
+*Last updated: 2026-02-25 after 02-01-PLAN.md execution (DISP-01, DISP-02, DISP-07, NAV-01, NAV-02 complete)*

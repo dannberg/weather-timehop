@@ -47,7 +47,7 @@ Plans:
 **Plans**: 2 plans
 
 Plans:
-- [ ] 02-01-PLAN.md — Custom hook, UI components (DatePicker, WeatherTable, SkeletonTable), App.tsx wiring, and CSS
+- [x] 02-01-PLAN.md — Custom hook, UI components (DatePicker, WeatherTable, SkeletonTable), App.tsx wiring, and CSS
 - [ ] 02-02-PLAN.md — Human verification of complete Phase 2 UI in browser
 
 ### Phase 3: Chart and Verdict
@@ -78,6 +78,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Data Layer | 3/3 | Complete    | 2026-02-25 |
-| 2. Core Display | 0/2 | Not started | - |
+| 2. Core Display | 1/2 | In progress | - |
 | 3. Chart and Verdict | 0/TBD | Not started | - |
 | 4. Polish | 0/TBD | Not started | - |
