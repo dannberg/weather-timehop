@@ -44,7 +44,11 @@ Plans:
   2. Each past year row shows that year's high temp, low temp, and precipitation for the selected date
   3. While data is loading, a loading state is visible — the page does not appear blank or broken
   4. The date picker defaults to today and changing it refreshes the list with the selected date's historical data
-**Plans**: TBD
+**Plans**: 2 plans
+
+Plans:
+- [ ] 02-01-PLAN.md — Custom hook, UI components (DatePicker, WeatherTable, SkeletonTable), App.tsx wiring, and CSS
+- [ ] 02-02-PLAN.md — Human verification of complete Phase 2 UI in browser
 
 ### Phase 3: Chart and Verdict
 **Goal**: Users can see a visual chart of temperature and precipitation across all years and a one-line verdict on whether today is unusual
@@ -74,6 +78,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Data Layer | 3/3 | Complete    | 2026-02-25 |
-| 2. Core Display | 0/TBD | Not started | - |
+| 2. Core Display | 0/2 | Not started | - |
 | 3. Chart and Verdict | 0/TBD | Not started | - |
 | 4. Polish | 0/TBD | Not started | - |
