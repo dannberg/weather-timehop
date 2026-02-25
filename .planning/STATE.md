@@ -10,27 +10,27 @@ See: .planning/PROJECT.md (updated 2026-02-23)
 ## Current Position
 
 Phase: 1 of 4 (Data Layer)
-Plan: 0 of TBD in current phase
-Status: Ready to plan
-Last activity: 2026-02-24 — Roadmap created, ready to begin Phase 1 planning
+Plan: 1 of 3 in current phase
+Status: In progress
+Last activity: 2026-02-25 — Completed 01-01-PLAN.md (project scaffold + data layer foundation)
 
-Progress: [░░░░░░░░░░] 0%
+Progress: [█░░░░░░░░░] 10%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 0
-- Average duration: —
-- Total execution time: —
+- Total plans completed: 1
+- Average duration: 3 min
+- Total execution time: 3 min
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| - | - | - | - |
+| 01-data-layer | 1/3 | 3 min | 3 min |
 
 **Recent Trend:**
-- Last 5 plans: —
+- Last 5 plans: 3 min
 - Trend: —
 
 *Updated after each plan completion*
@@ -45,19 +45,23 @@ Recent decisions affecting current work:
 - [Init]: Use Open-Meteo (not OpenWeatherMap) — OWM requires paid plan for historical data; Open-Meteo is free with 10,000 calls/day and no API key
 - [Init]: Pure client-side SPA — no backend server needed for v1; localStorage cache handles repeat visits
 - [Init]: Brooklyn-only for v1 — hardcoded to 40.6892, -73.9857; location picker deferred
+- [01-01]: getTodayLocal() uses Intl.DateTimeFormat en-CA locale — toISOString() returns UTC and gives wrong date after 7pm EST
+- [01-01]: isLeapYear() uses pure arithmetic — Date constructor silently rolls Feb 29 to March 1 in non-leap years
+- [01-01]: Historical cache key uses MM-DD (not full date) — all 15 years stored under one permanent key per calendar date
+- [01-01]: Current cache key uses full YYYY-MM-DD — auto-invalidates next day, 1-hour TTL as secondary guard
+- [01-01]: Cache contract: getCached returns data or null; orchestrator must NOT fall back to stale data on API failure
 
 ### Pending Todos
 
-None yet.
+None.
 
 ### Blockers/Concerns
 
 - [Phase 1]: Verify Open-Meteo rate limit weighted calculation with a real test call before committing to single-range-request architecture
 - [Phase 1]: Confirm `/v1/forecast` endpoint behavior for today's current conditions before wiring Phase 2 "today" row
-- [Phase 1]: Test JavaScript behavior for `new Date('YYYY-02-29')` in Vite/Node environment before writing leap year handler
 
 ## Session Continuity
 
-Last session: 2026-02-24
-Stopped at: Roadmap created — Phase 1 ready to plan
+Last session: 2026-02-25
+Stopped at: Completed 01-01-PLAN.md — Phase 1 Plan 1 of 3 done
 Resume file: None

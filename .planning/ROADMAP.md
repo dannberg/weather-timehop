@@ -31,7 +31,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 **Plans**: 3 plans
 
 Plans:
-- [ ] 01-01-PLAN.md — Project scaffold, types, date utilities, and cache service
+- [x] 01-01-PLAN.md — Project scaffold, types, date utilities, and cache service
 - [ ] 01-02-PLAN.md — Open-Meteo API service, response transform, and data orchestrator
 - [ ] 01-03-PLAN.md — End-to-end validation with real API calls and human verification
 
@@ -73,7 +73,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Data Layer | 0/3 | Planned | - |
+| 1. Data Layer | 1/3 | In progress | - |
 | 2. Core Display | 0/TBD | Not started | - |
 | 3. Chart and Verdict | 0/TBD | Not started | - |
 | 4. Polish | 0/TBD | Not started | - |

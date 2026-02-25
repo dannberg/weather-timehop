@@ -11,9 +11,9 @@ Requirements for initial release. Each maps to roadmap phases.
 
 - [ ] **DATA-01**: App fetches historical weather data for a selected date going back 10-20 years from Open-Meteo API
 - [ ] **DATA-02**: App fetches current-day weather (today's high/low, precipitation) as the anchor for comparison
-- [ ] **DATA-03**: Historical data is cached in localStorage to avoid redundant API calls
-- [ ] **DATA-04**: Timezone is set to America/New_York to prevent UTC date mismatch bugs
-- [ ] **DATA-05**: February 29 is handled gracefully (skips non-leap years without crashing)
+- [x] **DATA-03**: Historical data is cached in localStorage to avoid redundant API calls
+- [x] **DATA-04**: Timezone is set to America/New_York to prevent UTC date mismatch bugs
+- [x] **DATA-05**: February 29 is handled gracefully (skips non-leap years without crashing)
 
 ### Core Display
 
@@ -78,9 +78,9 @@ Which phases cover which requirements. Updated during roadmap creation.
 |-------------|-------|--------|
 | DATA-01 | Phase 1 | Pending |
 | DATA-02 | Phase 1 | Pending |
-| DATA-03 | Phase 1 | Pending |
-| DATA-04 | Phase 1 | Pending |
-| DATA-05 | Phase 1 | Pending |
+| DATA-03 | Phase 1 | Complete |
+| DATA-04 | Phase 1 | Complete |
+| DATA-05 | Phase 1 | Complete |
 | DISP-01 | Phase 2 | Pending |
 | DISP-02 | Phase 2 | Pending |
 | DISP-03 | Phase 3 | Pending |
@@ -100,4 +100,4 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 ---
 *Requirements defined: 2026-02-23*
-*Last updated: 2026-02-24 after roadmap creation*
+*Last updated: 2026-02-25 after 01-01-PLAN.md execution (DATA-03, DATA-04, DATA-05 complete)*
