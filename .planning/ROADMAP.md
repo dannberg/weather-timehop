@@ -28,7 +28,12 @@ Decimal phases appear between their surrounding integers in numeric order.
   2. Reloading the page or changing the date a second time uses cached data — no redundant network requests visible in browser DevTools
   3. Navigating to February 29 shows data for leap years only — the app does not crash, throw, or silently roll to March 1
   4. Checking the data after 7pm local time returns the correct local date, not the UTC date from the previous calendar day
-**Plans**: TBD
+**Plans**: 3 plans
+
+Plans:
+- [ ] 01-01-PLAN.md — Project scaffold, types, date utilities, and cache service
+- [ ] 01-02-PLAN.md — Open-Meteo API service, response transform, and data orchestrator
+- [ ] 01-03-PLAN.md — End-to-end validation with real API calls and human verification
 
 ### Phase 2: Core Display
 **Goal**: Users can see today's weather anchored at the top of a year-by-year comparison list, with loading and error states handled
@@ -68,7 +73,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Data Layer | 0/TBD | Not started | - |
+| 1. Data Layer | 0/3 | Planned | - |
 | 2. Core Display | 0/TBD | Not started | - |
 | 3. Chart and Verdict | 0/TBD | Not started | - |
 | 4. Polish | 0/TBD | Not started | - |
