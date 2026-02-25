@@ -12,7 +12,7 @@ Build a pure client-side SPA that answers one question at a glance: "Is today's 
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Data Layer** - Verified API pipeline with caching and timezone correctness
+- [x] **Phase 1: Data Layer** - Verified API pipeline with caching and timezone correctness
 - [ ] **Phase 2: Core Display** - Year-by-year comparison list with today's row anchored at top
 - [ ] **Phase 3: Chart and Verdict** - Temperature/precipitation charts and "is today unusual?" summary
 - [ ] **Phase 4: Polish** - Deviation color-coding, responsive layout, and clean visual design
@@ -32,8 +32,8 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 Plans:
 - [x] 01-01-PLAN.md — Project scaffold, types, date utilities, and cache service
-- [ ] 01-02-PLAN.md — Open-Meteo API service, response transform, and data orchestrator
-- [ ] 01-03-PLAN.md — End-to-end validation with real API calls and human verification
+- [x] 01-02-PLAN.md — Open-Meteo API service, response transform, and data orchestrator
+- [x] 01-03-PLAN.md — End-to-end validation with real API calls and human verification
 
 ### Phase 2: Core Display
 **Goal**: Users can see today's weather anchored at the top of a year-by-year comparison list, with loading and error states handled
@@ -73,7 +73,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Data Layer | 2/3 | In Progress|  |
+| 1. Data Layer | 3/3 | Complete | 2026-02-25 |
 | 2. Core Display | 0/TBD | Not started | - |
 | 3. Chart and Verdict | 0/TBD | Not started | - |
 | 4. Polish | 0/TBD | Not started | - |

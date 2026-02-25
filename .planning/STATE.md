@@ -10,28 +10,28 @@ See: .planning/PROJECT.md (updated 2026-02-23)
 ## Current Position
 
 Phase: 1 of 4 (Data Layer)
-Plan: 2 of 3 in current phase
-Status: In progress
-Last activity: 2026-02-25 — Completed 01-02-PLAN.md (Open-Meteo API integration + data orchestrator)
+Plan: 3 of 3 in current phase
+Status: Phase complete — all 3 plans done
+Last activity: 2026-02-25 — Completed 01-03-PLAN.md (end-to-end pipeline validation, human-verified)
 
-Progress: [██░░░░░░░░] 20%
+Progress: [███░░░░░░░] 30%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 2
-- Average duration: 3 min
-- Total execution time: 6 min
+- Total plans completed: 3
+- Average duration: ~11 min (including human-verify checkpoint wait time)
+- Total execution time: ~31 min
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| 01-data-layer | 2/3 | 6 min | 3 min |
+| 01-data-layer | 3/3 | ~31 min | ~10 min |
 
 **Recent Trend:**
-- Last 5 plans: 3 min, 3 min
-- Trend: Stable
+- Last 5 plans: 3 min, 3 min, ~25 min (incl. checkpoint)
+- Trend: Plan 3 was human-verify gated; code execution itself was fast
 
 *Updated after each plan completion*
 
@@ -53,6 +53,9 @@ Recent decisions affecting current work:
 - [01-02]: Re-export cache functions via direct re-export (not import+re-export) — tsc -b noUnusedLocals rejects the latter
 - [01-02]: isSelectedDateToday compares month+day (not full date) — browsing Feb 25, 2020 still shows today's forecast when today is Feb 25
 - [01-02]: Promise.allSettled via individual .then/.catch captures to avoid PromiseSettledResult unwrapping verbosity
+- [01-03]: Open-Meteo single-range-request architecture confirmed rate-limit safe — 5,500+ entries returned in one call with no issues
+- [01-03]: /v1/forecast endpoint returns today's date with valid temps — confirmed safe to wire as "today row" in Phase 2
+- [01-03]: localStorage polyfill must be injected into globalThis before module imports in Node.js validation scripts
 
 ### Pending Todos
 
@@ -60,11 +63,10 @@ None.
 
 ### Blockers/Concerns
 
-- [Phase 1]: Verify Open-Meteo rate limit weighted calculation with a real test call before committing to single-range-request architecture
-- [Phase 1]: Confirm `/v1/forecast` endpoint behavior for today's current conditions before wiring Phase 2 "today" row
+None — all Phase 1 blockers resolved by 01-03 validation run.
 
 ## Session Continuity
 
 Last session: 2026-02-25
-Stopped at: Completed 01-02-PLAN.md — Phase 1 Plan 2 of 3 done
+Stopped at: Completed 01-03-PLAN.md — Phase 1 complete (all 3 plans done)
 Resume file: None
