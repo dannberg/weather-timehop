@@ -13,7 +13,7 @@ Build a pure client-side SPA that answers one question at a glance: "Is today's 
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Data Layer** - Verified API pipeline with caching and timezone correctness
-- [ ] **Phase 2: Core Display** - Year-by-year comparison list with today's row anchored at top
+- [x] **Phase 2: Core Display** - Year-by-year comparison list with today's row anchored at top
 - [ ] **Phase 3: Chart and Verdict** - Temperature/precipitation charts and "is today unusual?" summary
 - [ ] **Phase 4: Polish** - Deviation color-coding, responsive layout, and clean visual design
 
@@ -48,7 +48,7 @@ Plans:
 
 Plans:
 - [x] 02-01-PLAN.md — Custom hook, UI components (DatePicker, WeatherTable, SkeletonTable), App.tsx wiring, and CSS
-- [ ] 02-02-PLAN.md — Human verification of complete Phase 2 UI in browser
+- [x] 02-02-PLAN.md — Human verification of complete Phase 2 UI in browser
 
 ### Phase 3: Chart and Verdict
 **Goal**: Users can see a visual chart of temperature and precipitation across all years and a one-line verdict on whether today is unusual
@@ -78,6 +78,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Data Layer | 3/3 | Complete    | 2026-02-25 |
-| 2. Core Display | 1/2 | In progress | - |
+| 2. Core Display | 2/2 | Complete    | 2026-02-26 |
 | 3. Chart and Verdict | 0/TBD | Not started | - |
 | 4. Polish | 0/TBD | Not started | - |
